@@ -45,33 +45,6 @@ const aboubakar = {
 
 </div>
 
-## 🚀 Projets à la une
-
-<div align="center">
-
-| Projet | Stack | Lien |
-|:--|:--|:--:|
-| 🌐 **Portfolio** | HTML · CSS · JavaScript | [Voir](https://aboubakar2007.github.io/portfolio/) |
-| 🛒 **sco_beanis** | React · TypeScript · Hono · Cloudflare | [Code](https://github.com/aboubakar2007/sco_beanis) |
-| 🗺️ **Carte interactive CI** | HTML · CSS · JavaScript · SVG | [Voir](https://aboubakar2007.github.io/carte-interactive-CI-/) |
-| 🚗 **Site voiture d'occasion** | HTML · CSS · JavaScript | [Voir](https://aboubakar2007.github.io/site-voiture-occasion/) |
-| ⚽ **Site football** | HTML · CSS · JavaScript | [Voir](https://aboubakar2007.github.io/SITE-FOOTBALL/) |
-
-</div>
-
-## 📊 Statistiques
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=aboubakar2007&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=22d3ee&icon_color=a855f7&text_color=c9d1d9&rank_icon=github"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aboubakar2007&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=22d3ee&text_color=c9d1d9"/>
-
-<img width="85%" src="https://streak-stats.demolab.com?user=aboubakar2007&theme=tokyonight&hide_border=true&background=0d1117&ring=a855f7&fire=22d3ee&currStreakLabel=22d3ee"/>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=aboubakar2007&bg_color=0d1117&color=22d3ee&line=a855f7&point=ffffff&area=true&hide_border=true"/>
-
-</div>
-
 ## 🐍 Mes contributions
 
 <div align="center">
