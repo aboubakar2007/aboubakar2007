@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="12" viewBox="0 0 1200 12">
+<defs>
+  <linearGradient id="g" x1="0" x2="1" spreadMethod="reflect">
+    <stop offset="0" stop-color="#a855f7"/><stop offset="0.5" stop-color="#22d3ee"/><stop offset="1" stop-color="#a855f7"/>
+    <animateTransform attributeName="gradientTransform" type="translate" values="0 0;1 0" dur="4s" repeatCount="indefinite"/>
+  </linearGradient>
+  <filter id="b"><feGaussianBlur stdDeviation="2.5"/></filter>
+</defs>
+<rect y="5" width="1200" height="2" rx="1" fill="url(#g)" filter="url(#b)"/>
+<rect y="5" width="1200" height="2" rx="1" fill="url(#g)"/>
+<circle cy="6" r="3" fill="#fff"><animate attributeName="cx" values="0;1200" dur="4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" dur="4s" repeatCount="indefinite"/></circle>
+</svg>
