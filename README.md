@@ -12,8 +12,7 @@
 
 <a href="https://aboubakar2007.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=googlechrome&logoColor=22d3ee"/></a>
 <a href="https://www.linkedin.com/in/noursery-aboubakar-doumbia-b53a40262"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:anoursery@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<img src="https://komarev.com/ghpvc/?username=aboubakar2007&style=for-the-badge&color=a855f7&label=VISITES"/>
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=anoursery@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
 <br/><br/>
 <img src="./assets/divider.svg" width="100%"/>
