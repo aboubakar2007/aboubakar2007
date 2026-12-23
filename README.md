@@ -34,22 +34,3 @@ const aboubakar = {
   dispo:    () => "Ouvert aux collaborations et missions 🚀",
 };
 ```
-
-## 🛠️ Stack technique
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,bootstrap,nodejs,php,python&theme=dark&perline=10"/>
-<br/><br/>
-<img src="https://skillicons.dev/icons?i=cloudflare,mysql,flutter,dart,git,github,vscode,figma&theme=dark&perline=10"/>
-
-</div>
-
-<div align="center">
-<img src="./assets/divider.svg" width="100%"/>
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Lora&style=italic&size=18&duration=6000&pause=2500&color=94A3B8&center=true&vCenter=true&multiline=true&width=800&height=70&lines=%22Le+code+est+comme+l'humour+%3A;quand+il+faut+l'expliquer%2C+c'est+qu'il+est+mauvais.%22+%E2%80%94+Cory+House" alt="quote"/>
-
-</div>
